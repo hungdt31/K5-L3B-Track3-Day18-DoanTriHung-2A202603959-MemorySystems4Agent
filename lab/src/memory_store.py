@@ -408,7 +408,7 @@ def _extract_profession(sentence: str) -> str | None:
     patterns = (
         r"nghề(?:\s+nghiệp)?(?:\s+(?:của\s+mình|hiện\s+tại))?(?:\s+thì)?\s+(?:vẫn\s+là|là)\s+([^\n.,;!?]+)",
         r"\bnghề\s+(?!nghiệp\b)([A-Za-zÀ-ỹ0-9/\- ]{2,40})",
-        r"(?:đang\s+làm|làm\s+nghề|(?:mình|tôi)\s+làm)\s+(?:vị\s+trí\s+)?([^\n.,;!?]+)",
+        r"(?:đang\s+làm|làm\s+nghề|(?:mình|tôi|và)\s+làm)\s+(?:vị\s+trí\s+)?([^\n.,;!?]+)",
         r"(?:giờ|hiện\s+tại)\s+(?:đã\s+)?chuyển\s+sang\s+(?:làm\s+)?([^\n.,;!?]+)",
     )
 
