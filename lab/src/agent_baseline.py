@@ -48,10 +48,11 @@ def _is_recall_query(message: str) -> bool:
     low = _casefold(message).strip()
     if not low:
         return False
-    if low.endswith("?"):
+    if "?" in low:
         return True
     query_cues = (
         "nhắc lại",
+        "hãy nhắc",
         "cho mình biết",
         "tóm tắt",
         "mô tả ngắn gọn",

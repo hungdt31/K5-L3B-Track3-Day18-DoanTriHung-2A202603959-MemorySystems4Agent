@@ -151,6 +151,8 @@ def _is_question(sentence: str) -> bool:
     low = _casefold(s)
     if any(marker in low for marker in _QUESTION_MARKERS):
         return True
+    if (low.startswith("nhắc lại ") and not low.startswith("nhắc lại lần cuối")) or low.startswith("hãy nhắc "):
+        return True
     if re.search(r"\b(?:có|còn)\b[^.,;!?]{1,50}\bkhông\s*\.?$", low) and not re.search(
         r"\b(?:không còn|không phải|không sống|không thích|không muốn)\b", low
     ):
